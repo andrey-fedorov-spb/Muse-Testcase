@@ -3,8 +3,8 @@ deck: MUSE OS — Implementation Approach
 audience: Mo Chahdi (Executive Chairman & COO, Muse Group)
 author: Andrey Fjodorov
 status: draft
-updated: 2026-06-08 10:25
-output: presentations/muse-os-case-response-v103.html  # latest; each render increments the version, never overwrites. Always also copied to ../index.html (canonical latest; open this one).
+updated: 2026-06-08 19:15
+output: presentations/muse-os-case-response-v104.html  # latest; each render increments the version, never overwrites. Always also copied to ../index.html (canonical latest; open this one).
 ---
 
 # Deck manifest — MUSE OS Implementation Approach

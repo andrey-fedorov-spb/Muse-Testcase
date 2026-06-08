@@ -27,7 +27,7 @@
   .inner{width:100%;max-width:1120px;margin:0 auto;}
   .kicker{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:.5rem;}
   h1{font-size:2.6rem;line-height:1.1;letter-spacing:-.02em;margin-bottom:1rem;}
-  h2.section{font-size:1.9rem;line-height:1.12;letter-spacing:-.015em;margin-bottom:.8rem;}
+  h2.section{font-size:1.9rem;line-height:1.12;letter-spacing:-.015em;margin:0 0 1.1rem;background:var(--teal);color:#fff;padding:.5rem .9rem;border-radius:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
   h3.subhead{font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:1rem;}
   .subtitle{color:var(--muted);font-size:1rem;margin-bottom:1.2rem;}
   .lead-para{font-size:1.4rem;line-height:1.5;max-width:60ch;margin-bottom:1.6rem;}
@@ -113,7 +113,7 @@
   .sv1 .pi,.sv2 .pi,.sv3 .pi,.sv4 .pi,.sv5 .pi,.sv6 .pi{color:var(--muted);font-size:.9rem;}
   .sv2 .card2{border:1px solid var(--line);border-top:4px solid var(--pc);border-radius:10px;padding:.55rem 1rem;margin-bottom:.5rem;}
   .sv2 .pn{font-size:1.35rem;font-weight:800;color:var(--pc);}
-  .sv3 h2.section{margin-bottom:2.4rem;}
+  .sv3 h2.section{margin-bottom:2.4rem;background:none;color:var(--ink);padding:0;}/* agenda slide spans all parts — no part-colour banner */
   .sv3 .row{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.5rem;}
   .sv3 .badge{flex:0 0 46px;height:46px;border-radius:50%;background:var(--pc);color:#fff;font-weight:800;font-size:1.3rem;display:flex;align-items:center;justify-content:center;}
   .sv3 .pn{font-size:1.35rem;font-weight:800;color:var(--pc);}
@@ -181,7 +181,7 @@
   <div class="row c1"><div class="badge">1</div><div><div class="pn">Muse OS Operational Model</div><div class="pd">This part explains how to implement and operate the model.</div><div class="pi">Organizational model · Processes · Decision making · Meetings & calls · Technology · Information · People</div></div></div>
   <div class="row c2"><div class="badge">2</div><div><div class="pn">Muse OS 2026 Goals</div><div class="pd">This part outlines how to reach the four 2026 Muse OS goals.</div><div class="pi">Reporting · Impact · Speed · M&A</div></div></div>
   <div class="row c3"><div class="badge">3</div><div><div class="pn">Project Management</div><div class="pd">This part shows how the program is delivered and controlled.</div><div class="pi">Change Mgmt · Team · Risks · Cost · Timeline</div></div></div>
-  <div class="row c4"><div class="badge">4</div><div><div class="pn">Examples</div><div class="pd">This part walks through two worked cases — down to a week-1 action.</div><div class="pi">Revenue · Efficiency/cost</div></div></div>
+  <div class="row c4"><div class="badge">4</div><div><div class="pn">Examples</div><div class="pd">This part walks through three AI-automation examples — idea, impact &amp; metric.</div><div class="pi">User Acquisition · Next-Best-Action · Customer Support</div></div></div>
   <div class="row ca"><div class="badge">A</div><div><div class="pn">Appendix 1</div><div class="pd">This appendix maps where each of Mo's nine questions is addressed.</div></div></div>
 </div></section>
 
@@ -520,17 +520,24 @@
 <section class="slide p3"><div class="inner">
   <div class="kicker">Part 3 · Project Management — Mo Q6</div>
   <h2 class="section">Project Risks</h2>
-  <p>Each risk → its concrete first move when it shows up. Reviewed monthly off the dashboard.</p>
   <div class="two">
     <div class="col">
-      <div class="vstep" style="border-bottom:none;"><div class="n">1</div><div class="c"><div class="t">Leaders decide outside the system <span style="color:var(--warn);font-weight:600;font-style:italic;font-size:.8rem;">— escalation creep</span></div><ul class="ss"><li>Build their next weekly review for them — dashboard only — and run it live.</li><li>Answer every "what's the status?" by opening the dashboard; a missing number is logged and added within 48h.</li></ul></div></div>
-      <div class="vstep" style="border-bottom:none;"><div class="n">2</div><div class="c"><div class="t">Shadow spreadsheets & private trackers <span style="color:var(--warn);font-weight:600;font-style:italic;font-size:.8rem;">— workarounds</span></div><ul class="ss"><li>Have each advocate list the sheets their team opens weekly; take the top 5.</li><li>Close the gap that sheet fills, move its data in, then delete it together — replace it, don't ban it.</li></ul></div></div>
-      <div class="vstep" style="border-bottom:none;"><div class="n">3</div><div class="c"><div class="t">Adoption stalls after the pilot <span style="color:var(--warn);font-weight:600;font-style:italic;font-size:.8rem;">— flat adoption %</span></div><ul class="ss"><li>Pull 3 hard before/after numbers; send the pilot's advocate — not me — to present them next door.</li><li>Roll out only the exact thing that moved a number; park the rest.</li></ul></div></div>
+      <div class="layerhead">People Risks</div>
+      <div class="vstep" style="border-bottom:none;"><div class="n">1</div><div class="c"><div class="t">Workarounds <span style="color:var(--muted);font-weight:400;font-size:.85rem;">— side spreadsheets / private trackers outside the system.</span></div></div></div>
+      <div class="vstep" style="border-bottom:none;"><div class="n">2</div><div class="c"><div class="t">Ownership drift <span style="color:var(--muted);font-weight:400;font-size:.85rem;">— initiatives run without a clearly named DRI.</span></div></div></div>
+      <div class="vstep" style="border-bottom:none;"><div class="n">3</div><div class="c"><div class="t">Escalation creep <span style="color:var(--muted);font-weight:400;font-size:.85rem;">— decisions that belong in teams keep moving upward.</span></div></div></div>
+      <div class="vstep" style="border-bottom:none;"><div class="n">4</div><div class="c"><div class="t">System visibility loss <span style="color:var(--muted);font-weight:400;font-size:.85rem;">— decisions, progress & outcomes stop being captured in Confluence / Jira / dashboards.</span></div></div></div>
+      <div class="callout"><b>All four → addressed by change management & communications:</b>
+        <ol style="margin:.3rem 0 0 1.2rem;padding:0;font-size:.88rem;line-height:1.45;">
+          <li>Give people the necessary information.</li>
+          <li>Feedback loops — so you know what's happening.</li>
+          <li>Small iterations — concept → inspect → adapt.</li>
+          <li>Do changes people really need, that make their work easier & better.</li>
+        </ol></div>
     </div>
     <div class="col">
-      <div class="vstep" style="border-bottom:none;"><div class="n">4</div><div class="c"><div class="t">Ownership drifts, delivery stalls <span style="color:var(--warn);font-weight:600;font-style:italic;font-size:.8rem;">— no DRI / no movement</span></div><ul class="ss"><li>One named DRI on every line; no DRI → the line is visibly paused until a lead names one.</li><li>The weekly review reads out any line stalled 7 days; the lead assigns an owner on the spot.</li></ul></div></div>
-      <div class="vstep" style="border-bottom:none;"><div class="n">5</div><div class="c"><div class="t">Sensitive data pasted into a public model <span style="color:var(--warn);font-weight:600;font-style:italic;font-size:.8rem;">— off-policy use</span></div><ul class="ss"><li>A one-page "can / can't paste" with 5 examples in onboarding; give an approved tool easier than the workaround.</li><li>Log prompts at the gateway; review flags weekly with Security; revoke on misuse, with a clear path back.</li></ul></div></div>
-      <div class="vstep" style="border-bottom:none;"><div class="n">6</div><div class="c"><div class="t">Boil-the-ocean / over-engineering <span style="color:var(--warn);font-weight:600;font-style:italic;font-size:.8rem;">— slipping milestones</span></div><ul class="ss"><li>Cap the pilot at one division and one process for 30 days; scope written down, additions refused.</li><li>Every build names the KR it moves or it waits; ship live every 2 weeks or cut scope.</li></ul></div></div>
+      <div class="layerhead">Technological Risks</div>
+      <div class="vstep" style="border-bottom:none;"><div class="n">1</div><div class="c"><div class="t">Critical dependency on one vendor <span style="color:var(--muted);font-weight:400;font-size:.85rem;">— lock-in to a single LLM / tool provider.</span></div><ul class="ss"><li><strong>Response:</strong> build the system vendor-agnostic — a model gateway abstracts providers; LLMs & tools stay swappable; no lock-in.</li></ul></div></div>
     </div>
   </div>
 </div></section>
@@ -538,134 +545,99 @@
 <!-- 18 · PROJECT COST -->
 <section class="slide p3"><div class="inner">
   <div class="kicker">Part 3 · Project Management</div>
-  <h2 class="section">Project Cost</h2>
-  <p><strong>Indicative.</strong> Assumes <strong>~500 staff</strong> (~300 product/eng), <strong>€70k</strong> blended fully-loaded. Firm with Finance + HR headcount.</p>
-  <table>
-    <thead><tr><th>Cost category</th><th>Year-1 (indicative)</th><th>How it's calculated</th></tr></thead>
-    <tbody>
-      <tr><td class="lead">People & effort — mostly reallocated</td><td class="teal">~€0.3M new</td><td>Head of Ops = budgeted role · ~10 advocates × 10% × €70k ≈ €70k · +1 AI/ML eng ≈ €120k · IT/Security ≈ €40k</td></tr>
-      <tr><td class="lead">AI tool licenses — per-seat</td><td class="teal">~€0.35M / yr</td><td>~300 eng × €1,000 + ~200 others × €300 ≈ €360k</td></tr>
-      <tr><td class="lead">LLM usage — tokens</td><td class="teal">~€0.5M / yr</td><td>~500 users × ~€1,000/yr at full adoption; caching cuts 40–60% later</td></tr>
-      <tr><td class="lead">AI platform & infra</td><td class="teal">~€0.4M</td><td>Gateway · knowledge base/RAG · observability · connectors (mid of €0.3–0.6M)</td></tr>
-      <tr><td class="lead">Training & enablement (L&D)</td><td class="teal">~€0.1M</td><td>AI courses + onboarding — mostly existing L&D time</td></tr>
-      <tr><td class="lead">Change & comms</td><td class="teal">~€0.02M</td><td>Weekly notes + advocate group — near-zero cash</td></tr>
-      <tr><td class="lead">Contingency (15%)</td><td class="teal">~€0.25M</td><td>Hal Leonard data cleanup / integration surprises</td></tr>
-      <tr><td class="lead"><strong>Total — Year 1</strong></td><td class="teal"><strong>~€1.9M</strong></td><td>≈ <strong>4–6% of ~€35M payroll</strong> (500 × €70k)</td></tr>
-    </tbody>
-  </table>
-  <p class="punch"><strong>ROI:</strong> the spend is a fraction of <strong>one point</strong> of FTE productivity.<br>The Impact goal (<strong>+30% Rev/FTE, +35% EBITDA/FTE</strong>) is the return — it pays for itself many times over.</p>
+  <h2 class="section">Project Costs — Under Construction 🚧</h2>
+  <br><br>
+  <p style="color:var(--warn);font-weight:700;">🚧 Not finished — main cost categories only; amounts to be firmed with Finance.</p>
+  <br><br>
+  <div class="vstep" style="border-bottom:none;"><div class="n">1</div><div class="c"><strong>People cost</strong> — salaries of the people involved in the changes.</div></div>
+  <div class="vstep" style="border-bottom:none;"><div class="n">2</div><div class="c"><strong>Token cost</strong> — LLM usage once the company runs on AI; scales with adoption.</div></div>
+  <div class="vstep" style="border-bottom:none;"><div class="n">3</div><div class="c"><strong>Software licenses</strong> — for the tools installed to make the company AI-native.</div></div>
+  <div class="vstep" style="border-bottom:none;"><div class="n">4</div><div class="c"><strong>Servers / hosting</strong> — if some solutions need to be hosted.</div></div>
 </div></section>
 
 <!-- 19 · PROJECT TIMELINE -->
 <section class="slide p3"><div class="inner">
   <div class="kicker">Part 3 · Project Management</div>
   <h2 class="section">Project Timeline</h2>
-  <p><strong>No big-bang.</strong> Every phase ends with something <em>live</em>; <strong>Day 60 is an explicit go/no-go gate</strong> before scaling. Indicative — sequenced from the goals, the process method, and the M&A plan.</p>
-  <table>
-    <thead><tr><th>When</th><th>Key deliverable</th><th>Key activities</th><th>Areas</th></tr></thead>
-    <tbody>
-      <tr><td class="lead">Weeks 1–2</td><td class="teal">First live exec dashboard (1 division); advocate group named</td><td>Baseline metrics; pick the pilot; first weekly note</td><td>Reporting · Information · People</td></tr>
-      <tr><td class="lead">Days 1–30 · Pilot</td><td class="teal">One division fully live: dashboard + DRIs + weekly loop, no decks</td><td>Map first processes; set decision rights; ship first automation</td><td>Operating model on one division</td></tr>
-      <tr><td class="lead">Days 31–60 · Prove</td><td class="teal">3 proof points; KPIs per function; advocates recruited</td><td>Instrument the release pipeline; find improvement rooms; 5–10-entity context graph</td><td>Speed · Impact · Information</td></tr>
-      <tr><td class="lead" style="color:var(--warn);">Day 60 · ⟂ Gate</td><td class="teal"><strong>Go / no-go to scale</strong> — on the pilot's evidence</td><td>Review proof points with EL</td><td>Decision</td></tr>
-      <tr><td class="lead">Days 61–90 · Scale</td><td class="teal">All divisions on one cadence; reporting 100% from system; first 2 playbooks</td><td>Roll out the loop; stand up gateway + MCPs</td><td>Technology · Reporting · Processes</td></tr>
-      <tr><td class="lead">Q3 · Embed</td><td class="teal">1 AI redesign live per function; M&A framework built</td><td>AI courses live; proficiency bar; risk register monthly</td><td>People/L&D · Processes · M&A (build)</td></tr>
-      <tr><td class="lead">Q4 · Compound</td><td class="teal">KRs trending to target; 10–15 processes automated; framework applied to 1 deal</td><td>Scale redesigns; battle-test the playbook</td><td>Impact · Speed · M&A (apply)</td></tr>
-    </tbody>
-  </table>
-  <div class="callout"><b>First move — this week:</b> lock the pilot division and baseline its metrics (release time, Rev/FTE).</div>
+  <p>Two tracks in parallel: the architecture build, and quick wins from day 1.</p>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">Big Things — the architecture track</div>
+  <div class="vstep" style="border-bottom:none;"><div class="n">1</div><div class="c"><strong>Q1 — establish the proper architecture</strong> — set up the software solutions, servers & infrastructure.</div></div>
+  <div class="vstep" style="border-bottom:none;"><div class="n">2</div><div class="c"><strong>Q2 — pilot run on an acquired business</strong> — small things run in parallel.</div></div>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">Quick wins track — in parallel, from day 1</div>
+  <div class="vstep" style="border-bottom:none;"><div class="n">3</div><div class="c"><div class="t">Quick wins</div><ul class="ss"><li><strong>Start from day 1</strong> - no need to wait for the architecture.</li><li>Improve processes, decision-making, dashboards.</li><li>Indicatively, one process / decision-making / dashboard improvement <strong>every 2 weeks</strong>.</li></ul></div></div>
+  <div class="vstep" style="border-bottom:none;"><div class="n">4</div><div class="c"><strong>By month 3</strong>, fold these small changes into proper architecture shape.</div></div>
 </div></section>
 
 <!-- 20 · DIVIDER PART 4 -->
 <section class="slide divider p4"><div class="inner">
   <div class="part">Part 4</div>
   <h1>Examples</h1>
-  <div class="sub" style="color:#9aa6b2;font-size:2.1rem;margin:3.5rem auto .5rem;max-width:80ch;">Six candidate cases — pick one revenue + one efficiency.</div>
-  <div class="foot" style="font-size:1.25rem;margin:0;color:#9aa6b2;opacity:1;line-height:1.4;">Revenue: R1 · R2 · R3 &nbsp;&nbsp;|&nbsp;&nbsp; Efficiency: E1 · E2 · E3</div>
+  <div class="sub" style="color:#9aa6b2;font-size:2.1rem;margin:3.5rem auto .5rem;max-width:80ch;">Three AI-automation examples — each with its impact.</div>
+  <div class="foot" style="font-size:1.25rem;margin:0;color:#9aa6b2;opacity:1;line-height:1.4;">User Acquisition · Next-Best-Action (CRM) · Customer Support</div>
 </div></section>
 
-<!-- 21 · EXAMPLE R1 -->
+<!-- 21 · EXAMPLE 1 — USER ACQUISITION -->
 <section class="slide p4"><div class="inner">
-  <div class="kicker">Part 4 · Example R1 — Revenue</div>
-  <h2 class="section">💰 MuseScore Demand → Hal Leonard Catalog</h2>
-  <p>Wire MuseScore's live search-intent into Hal Leonard's <strong>licensed</strong> catalog, plus AI-timed free→Pro.</p>
-  <div class="vflow">
-    <div class="vstep"><div class="n">1</div><div class="c"><div class="t">Process today</div><ul class="ss"><li>Flat freemium: one-size onboarding, manual lifecycle emails, conversion flat.</li><li>Hal Leonard's catalog sits in a separate silo — blind to MuseScore demand.</li></ul></div></div>
-    <div class="vstep"><div class="n">2</div><div class="c"><div class="t">AI redesign</div><ul class="ss"><li>Score each search session's intent; detect demand gaps (high-search titles with no good official arrangement) and match Hal Leonard's rights.</li><li>Surface the licensed arrangement at the moment of intent; personalize the Pro-upgrade timing.</li></ul></div></div>
-    <div class="vstep"><div class="n">3</div><div class="c"><div class="t">Muse OS wrap</div><ul class="ss"><li>DRI = CRO (Alexey). Conversion + cross-sell ARPU live on the dashboard; reviewed every Thursday.</li></ul></div></div>
-    <div class="vstep metric"><div class="n">→</div><div class="c"><div class="t">Metric moved</div><div class="d">free→Pro conversion + a new catalog cross-sell line → <strong>Revenue/FTE</strong>.</div></div></div>
-  </div>
-  <div class="callout"><b>Indicative (illustrative):</b> +0.3pp conversion on ~10M users ≈ $1.2M ARR; 1% of ~5M gap-searches × ~$5 ≈ $2.5M → <strong>~$2–5M ARR, year 1</strong>.<br><b>Week-1:</b> ship one intent-scored offer to 5% of search sessions for the top-200 demand-gap titles Hal Leonard already owns.</div>
+  <div class="kicker">Part 4 · Example 1</div>
+  <h2 class="section">💰 AI Automation for User Acquisition</h2>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">AI Automation</div>
+  <ul style="margin:.5rem 0 0 1.2rem;padding:0;list-style:disc;line-height:1.7;">
+    <li>Automated tracking of creative performance in social media ad cabinets</li>
+    <li>Ad budget management — raise budgets for creative that perform, cut budgets for others</li>
+    <li>Competitor analysis</li>
+    <li>Automated recommendations for new creatives</li>
+  </ul>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">Impact</div>
+  <ul style="margin:.5rem 0 0 1.2rem;padding:0;list-style:disc;line-height:1.7;">
+    <li>Man-power cost cutting</li>
+    <li>Lower acquisition cost due to faster and more accurate budget management</li>
+    <li>More effective user acquisition.</li>
+    <li><strong>Impacted metric:</strong> CAC ↓ · UA ↑ → <strong>Revenue/FTE</strong>.</li>
+  </ul>
 </div></section>
 
-<!-- 22 · EXAMPLE R2 -->
+<!-- 22 · EXAMPLE 2 — NBA CRM -->
 <section class="slide p4"><div class="inner">
-  <div class="kicker">Part 4 · Example R2 — Revenue</div>
-  <h2 class="section">💰 Dormant Catalog → Digital SKUs</h2>
-  <p>An AI engraving/arrangement pipeline turns Hal Leonard's dormant print back-catalog into interactive digital product.</p>
-  <div class="vflow">
-    <div class="vstep"><div class="n">1</div><div class="c"><div class="t">Process today</div><ul class="ss"><li>Arrangements produced by human engravers — slow, costly, unscalable.</li><li>The long tail is never digitized; per-unit manual economics don't justify it.</li></ul></div></div>
-    <div class="vstep"><div class="n">2</div><div class="c"><div class="t">AI redesign</div><ul class="ss"><li>OMR digitizes the print source (Muse owns best-in-class score recognition).</li><li>AI generates instrument parts, transposes keys, grades difficulty, makes UG tabs + playback.</li><li>The arranger becomes a reviewer — one title explodes into many sellable SKUs.</li></ul></div></div>
-    <div class="vstep"><div class="n">3</div><div class="c"><div class="t">Muse OS wrap</div><ul class="ss"><li>DRI = Catalog / Content lead. SKUs-live + SKU→sale rate on the dashboard; reviewed Thursday.</li></ul></div></div>
-    <div class="vstep metric"><div class="n">→</div><div class="c"><div class="t">Metric moved</div><div class="d">new digital inventory at near-zero marginal cost → <strong>Revenue/FTE</strong> + <strong>EBITDA/FTE</strong>.</div></div></div>
-  </div>
-  <div class="callout"><b>Indicative (illustrative):</b> ~50k dormant titles × ~5 SKUs = ~250k SKUs; modest ~$10/yr blended → <strong>~$3–8M ARR</strong>.<br><b>Week-1:</b> run OMR→arrangement on 100 dormant titles; list guitar + piano + vocal SKUs; measure SKU→sale vs a manual baseline.</div>
+  <div class="kicker">Part 4 · Example 2</div>
+  <h2 class="section">💰 AI Next-Best-Action for CRM</h2>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">AI Automation</div>
+  <ul style="margin:.5rem 0 0 1.2rem;padding:0;list-style:disc;line-height:1.7;">
+    <li>Analyze each user's behavior.</li>
+    <li>Predict and recommend the best next touch per client — to prevent churn and lift engagement.</li>
+  </ul>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">Impact</div>
+  <ul style="margin:.5rem 0 0 1.2rem;padding:0;list-style:disc;line-height:1.7;">
+    <li>Lower churn.</li>
+    <li>Higher engagement.</li>
+    <li><strong>Impacted metric:</strong> churn ↓ · engagement ↑ → <strong>Revenue/FTE</strong>.</li>
+  </ul>
 </div></section>
 
-<!-- 23 · EXAMPLE R3 -->
+<!-- 23 · EXAMPLE 3 — SUPPORT -->
 <section class="slide p4"><div class="inner">
-  <div class="kicker">Part 4 · Example R3 — Revenue</div>
-  <h2 class="section">💰 Cross-Brand Next-Best-Action</h2>
-  <p>One AI lifecycle engine across MuseScore, Ultimate Guitar & Audacity — the best intervention, at the best moment, per user.</p>
-  <div class="vflow">
-    <div class="vstep"><div class="n">1</div><div class="c"><div class="t">Process today</div><ul class="ss"><li>Lifecycle is per-brand, manual and generic; churn handled by static rules.</li><li>Alexey's "Best / Next-Best-Action" is started but pre-production and B2B-siloed.</li></ul></div></div>
-    <div class="vstep"><div class="n">2</div><div class="c"><div class="t">AI redesign</div><ul class="ss"><li>Unify behavioral signals into a per-user feature store across the brands.</li><li>A model picks the action (annual upsell · win-back · bundle · UG↔MuseScore cross-sell) + timing + message.</li><li>A continuous experiment loop kills losers fast, scales the winner (Mo's power-law).</li></ul></div></div>
-    <div class="vstep"><div class="n">3</div><div class="c"><div class="t">Muse OS wrap</div><ul class="ss"><li>DRI = CRO (Alexey). Churn · ARPU · win-back live on the dashboard; reviewed Thursday.</li></ul></div></div>
-    <div class="vstep metric"><div class="n">→</div><div class="c"><div class="t">Metric moved</div><div class="d">retention + ARPU at flat headcount → <strong>Revenue/FTE</strong> (and <strong>EBITDA/FTE</strong>).</div></div></div>
-  </div>
-  <div class="callout"><b>Indicative (illustrative):</b> on ~$80M subs, ~2pp churn cut + ~3% ARPU lift ≈ <strong>~$3–6M ARR</strong>.<br><b>Week-1:</b> NBA pilot on lapsing UG Pro annual renewals — three AI interventions vs the static flow; read win-back lift Thursday.</div>
-</div></section>
-
-<!-- 24 · EXAMPLE E1 -->
-<section class="slide p4"><div class="inner">
-  <div class="kicker">Part 4 · Example E1 — Efficiency</div>
-  <h2 class="section">⚙️ Engrave Once — Catalog Digitization</h2>
-  <p>Digitize & tag the Hal Leonard print catalog with <strong>Muse's own OMR</strong> — the acquirer owns the exact tool the acquired company's manual process needs.</p>
-  <div class="vflow">
-    <div class="vstep"><div class="n">1</div><div class="c"><div class="t">Process today</div><ul class="ss"><li>Editors re-key/engrave and hand-tag metadata one title at a time.</li><li>Hundreds of thousands of titles; the bottleneck to monetizing the catalog ("stuck in the 90s").</li></ul></div></div>
-    <div class="vstep"><div class="n">2</div><div class="c"><div class="t">AI redesign</div><ul class="ss"><li>OMR does first-pass digitization; a Claude agent drafts the metadata (instrument · genre · grade · key · rights).</li><li>A score-diff check flags low-confidence bars — people move from <em>doing</em> to <em>QA-ing</em>.</li></ul></div></div>
-    <div class="vstep"><div class="n">3</div><div class="c"><div class="t">Muse OS wrap</div><ul class="ss"><li>DRI = Catalog ops lead. Titles/day + cost/title on the dashboard; reviewed Thursday.</li></ul></div></div>
-    <div class="vstep metric"><div class="n">→</div><div class="c"><div class="t">Metric moved</div><div class="d">manual hours removed, throughput 3–4× → <strong>EBITDA/FTE</strong>.</div></div></div>
-  </div>
-  <div class="callout"><b>Indicative (illustrative):</b> ~15-FTE function, ~70% AI-eligible, ~3× throughput → <strong>~8–10 FTE freed ≈ €320–400k/yr</strong>, plus a backlog burn-down.<br><b>Week-1:</b> run OMR + metadata on 200 titles; measure first-pass accuracy and QA time vs the manual baseline.</div>
-</div></section>
-
-<!-- 25 · EXAMPLE E2 -->
-<section class="slide p4"><div class="inner">
-  <div class="kicker">Part 4 · Example E2 — Efficiency</div>
-  <h2 class="section">⚙️ Statements on Tap — Royalty & Licensing Ops</h2>
-  <p>AI royalty matching, statement generation and license quoting for Hal Leonard's back office.</p>
-  <div class="vflow">
-    <div class="vstep"><div class="n">1</div><div class="c"><div class="t">Process today</div><ul class="ss"><li>Sales reconciled to rights in spreadsheets; royalty splits computed semi-manually.</li><li>Statements assembled by hand each quarter; licenses quoted by a person reading contracts.</li></ul></div></div>
-    <div class="vstep"><div class="n">2</div><div class="c"><div class="t">AI redesign</div><ul class="ss"><li>An agent ingests sales/usage, matches to rights metadata, computes splits, and drafts the statement for sign-off.</li><li>A second skill turns an inbound license request into a first-draft quote with rights cleared; humans approve exceptions.</li></ul></div></div>
-    <div class="vstep"><div class="n">3</div><div class="c"><div class="t">Muse OS wrap</div><ul class="ss"><li>DRI = Finance / Licensing lead. Statement cycle-time + quote turnaround on the dashboard; reviewed Thursday.</li></ul></div></div>
-    <div class="vstep metric"><div class="n">→</div><div class="c"><div class="t">Metric moved</div><div class="d">manual hours removed; quarterly run weeks→days → <strong>EBITDA/FTE</strong> + real-time Finance.</div></div></div>
-  </div>
-  <div class="callout"><b>Indicative (illustrative):</b> ~20-FTE royalty+licensing, ~45% manual removed → <strong>~9 FTE ≈ €360k/yr</strong>; statement run 3–4 wk → days.<br><b>Week-1:</b> auto-draft the next statement batch for one catalog segment; compare accuracy and time vs the manual run.</div>
-</div></section>
-
-<!-- 26 · EXAMPLE E3 -->
-<section class="slide p4"><div class="inner">
-  <div class="kicker">Part 4 · Example E3 — Efficiency</div>
-  <h2 class="section">⚙️ One Rights Brain — UGC Moderation & Rights</h2>
-  <p>Cross-match millions of user uploads (MuseScore · Ultimate Guitar) against Muse's <strong>own</strong> Hal Leonard rights catalog.</p>
-  <div class="vflow">
-    <div class="vstep"><div class="n">1</div><div class="c"><div class="t">Process today</div><ul class="ss"><li>Human moderators review takedowns and flagged uploads case-by-case; slow SLA.</li><li>A long tail of badly-tagged content depresses search, discovery and conversion.</li></ul></div></div>
-    <div class="vstep"><div class="n">2</div><div class="c"><div class="t">AI redesign</div><ul class="ss"><li>A classifier cross-matches each upload/takedown against the structured Hal Leonard rights DB.</li><li>Auto-resolve clear matches, route genuine grey-areas to a human, auto-normalize metadata — moderators become exception-handlers.</li></ul></div></div>
-    <div class="vstep"><div class="n">3</div><div class="c"><div class="t">Muse OS wrap</div><ul class="ss"><li>DRI = Trust & Safety lead. Takedown SLA + cost/review + metadata coverage on the dashboard; reviewed Thursday.</li></ul></div></div>
-    <div class="vstep metric"><div class="n">→</div><div class="c"><div class="t">Metric moved</div><div class="d">cost/review down, SLA days→hours → <strong>EBITDA/FTE</strong> (discovery also lifts Revenue/FTE).</div></div></div>
-  </div>
-  <div class="callout"><b>Indicative (illustrative):</b> ~12-FTE T&S + metadata, ~60% auto-handled → <strong>~5–7 FTE ≈ €200–280k/yr</strong>; SLA days → hours.<br><b>Week-1:</b> run the classifier on one week of takedown requests; measure auto-resolve rate and SLA vs manual.</div>
+  <div class="kicker">Part 4 · Example 3</div>
+  <h2 class="section">⚙️ Customer Support Automation</h2>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">AI Automation</div>
+  <ul style="margin:.5rem 0 0 1.2rem;padding:0;list-style:disc;line-height:1.7;">
+    <li>Chats first — AI handles support chats.</li>
+    <li>Chat analytics → recommendations to improve the product.</li>
+    <li>Calls — apply AI to calls too, where they exist.</li>
+  </ul>
+  <hr class="layerdiv">
+  <div class="layerhead" style="margin-top:1.1rem;">Impact</div>
+  <ul style="margin:.5rem 0 0 1.2rem;padding:0;list-style:disc;line-height:1.7;">
+    <li>Cost-cutting (cost/ticket down).</li>
+    <li>Better client satisfaction → lower churn → higher revenue.</li>
+    <li>Lower CS contact rate → better CSAT.</li>
+    <li><strong>Impacted metric:</strong> <strong>EBITDA/FTE</strong> (cost) · <strong>Revenue/FTE</strong> (retention).</li>
+  </ul>
 </div></section>
 
 <!-- 23 · APPENDIX 1 -->
@@ -676,16 +648,16 @@
   <table>
     <thead><tr><th>#</th><th>Mo's question</th><th>Where it's answered</th></tr></thead>
     <tbody>
-      <tr><td class="lead">1</td><td>Cascade Muse OS to leadership & their teams</td><td class="teal">Change Management · People · Meetings & calls</td></tr>
-      <tr><td class="lead">2</td><td>Core components an OS should have</td><td class="teal">Part 1 — all seven dimensions</td></tr>
-      <tr><td class="lead">3</td><td>Daily / weekly / monthly rituals</td><td class="teal">Meetings & calls</td></tr>
-      <tr><td class="lead">4</td><td>Processes, decision rights, ownership, accountability</td><td class="teal">Decision making · Organizational model · Processes</td></tr>
-      <tr><td class="lead">5</td><td>Test impact, promote strong examples, repeatable patterns</td><td class="teal">Processes</td></tr>
-      <tr><td class="lead">6</td><td>Raise systemic problems, root cause, remove friction</td><td class="teal">Project Risks · Processes</td></tr>
-      <tr><td class="lead">7</td><td>Quantify impact on business outcomes</td><td class="teal">2026 Goals · Project Cost</td></tr>
-      <tr><td class="lead">8</td><td>2–3 core KRs for whether Muse OS works</td><td class="teal">2026 Goals (Reporting · Speed · Impact)</td></tr>
-      <tr><td class="lead">9</td><td>Signals Muse is becoming AI-first</td><td class="teal">Information · People</td></tr>
-      <tr><td class="lead">+</td><td>1–2 examples (revenue + efficiency/cost)</td><td class="teal">Part 4 — Examples 1 & 2</td></tr>
+      <tr><td class="lead">1</td><td>Cascade Muse OS to leadership & their teams</td><td><a class="xref" href="#s17">Change Management</a></td></tr>
+      <tr><td class="lead">2</td><td>Core components an OS should have</td><td><a class="xref" href="#s3">Operating Model — Part 1</a></td></tr>
+      <tr><td class="lead">3</td><td>Daily / weekly / monthly rituals</td><td>Depends on the <a class="xref" href="#s5">Processes</a></td></tr>
+      <tr><td class="lead">4</td><td>Processes, decision rights, ownership, accountability</td><td><a class="xref" href="#s5">Processes</a> · <a class="xref" href="#s6">Decision making</a></td></tr>
+      <tr><td class="lead">5</td><td>Test impact, promote strong examples, repeatable patterns</td><td><a class="xref" href="#s17">Change Management</a> · <a class="xref" href="#s10">People</a></td></tr>
+      <tr><td class="lead">6</td><td>Raise systemic problems, root cause, remove friction</td><td><a class="xref" href="#s17">Change Management</a></td></tr>
+      <tr><td class="lead">7</td><td>Quantify impact on business outcomes</td><td><a class="xref" href="#s5">Processes</a> · <a class="xref" href="#s6">Decision making</a></td></tr>
+      <tr><td class="lead">8</td><td>2–3 core KRs for whether Muse OS works</td><td><a class="xref" href="#s11">2026 Goals</a></td></tr>
+      <tr><td class="lead">9</td><td>Signals Muse is becoming AI-first</td><td><a class="xref" href="#s4">Organizational model</a> · <a class="xref" href="#s10">People</a></td></tr>
+      <tr><td class="lead">+</td><td>1–2 examples (revenue + efficiency/cost)</td><td><a class="xref" href="#s22">Part 4 — Examples</a></td></tr>
     </tbody>
   </table>
 </div></section>
